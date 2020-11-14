@@ -1,0 +1,1 @@
+A **TEAM SPIRIT** Project • *Lazuli PyPI page pending* • [SpiritMS](https://discord.gg/BWp2CR8Fqj) • [SpiritSuite](https://github.com/KOOKIIEStudios/SpiritSuite)
