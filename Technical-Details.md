@@ -3,20 +3,24 @@
 |---|---|---|
 | Python | 3.6.12 | 3.9.0 |
 
-    
+NOTE: Please do **not** use Python versions older than 3.6 because:
+1. f-strings are used
+2. dictionaries are assumed to be ordered
+---
 ### How to test:
-#### Generate the virtual environment
+#### Step 1: Generate the virtual environment
   - In the root of the repository, create a virtual environment using `Python -m venv venv`
-    - Substitute "Python" with whichever command you have assigned to Python 3.6 - 3.8
+    - Substitute "Python" with whichever command you have assigned to Python 3.6 - 3.9
   - Activate the virtual environment using `call venv\scripts\activate.bat` in Command Prompt 
-    - The command is `venv/scripts/activate` in Power Shell
+    - The command is `venv/scripts/activate` in PowerShell
     - Note: PowerShell can take both backslash and forward slashes, but CMD only accepts backslashes
     - Note: You can deactivate the venv by using the command deactivate
-  - Use the command `venv/scripts/pip install -r requirements.txt` to install the required modules
-    - Use `venv\scripts\pip install wheel`, if the above commands throw errors
-#### Import the module
+  - Use the command `pip install -r requirements.txt` to install the required modules
+    - Use `pip install wheel`, if the above commands throw errors
+#### Step 2: Import the module
   - In the root of the repository,activate the virtual environment (see above)
   - Start the Python REPL: `venv/scripts/python`
+    - Substitute "python" with whichever command you used in Step 1
   - Import the module: `from lazuli.database import Lazuli`
   - Proceed with testing. (Examples pending)
 
