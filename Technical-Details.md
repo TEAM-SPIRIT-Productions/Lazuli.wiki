@@ -23,9 +23,9 @@ NOTE: Please do **not** use Python versions older than 3.6 because:
     - Substitute "python" with whichever command you used in Step 1
   - Import the module: `from lazuli.database import Lazuli`
   - Proceed with testing. (Examples pending)
-
+---
 ### Automated Unit Testing
   - Unit tests pending
-
+---
 ### API Docs
-  - API Docs pending
+  - API Docs are hosted [here](https://team-spirit-productions.github.io/Lazuli/reference/lazuli/)
