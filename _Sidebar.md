@@ -3,6 +3,7 @@
   - [Wiki Home][home]
 ### Miscellaneous
   - [Technical Details][tech]
+  - [API Docs](https://team-spirit-productions.github.io/Lazuli/reference/lazuli/)
 
 [home]: https://github.com/TEAM-SPIRIT-Productions/Lazuli/wiki
 [tech]: https://github.com/TEAM-SPIRIT-Productions/Lazuli/wiki/Technical-Details
