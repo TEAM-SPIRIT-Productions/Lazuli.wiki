@@ -171,7 +171,7 @@ Acknowledgements:
 	
 - Modifying Account attributes (Basic)
   ```python
-  	from lazuli.database import Lazuli
+  from lazuli.database import Lazuli
 
   # Boilerplate code (see above)
   azure = Lazuli()
