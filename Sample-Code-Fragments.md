@@ -165,7 +165,7 @@ Acknowledgements:
   user = char.account
 
   ban_reason = user.ban_reason
-  vote_points = user.vote_points
+  vote_points = user.vp
   # Refer to API docs for full list of getters
   ```
 	
@@ -180,8 +180,8 @@ Acknowledgements:
   user = char.account
 
   user.ban_reason = "For hacking" # Changes the ban reason in database
-  user.vote_points = 632 # Sets the vote point to 632
-  user.add_vote_points(1) # Adds 1 vote point to existing pool
+  user.vp = 632 # Sets the vote point to 632
+  user.add_vp(1) # Adds 1 vote point to existing pool
   ```
 	
 - Advanced Account information manipulation
@@ -197,7 +197,7 @@ Acknowledgements:
   gender = user.get_stat_by_column("gender")
   creation_date = char.user.get_stat_by_column("createdat") # This is also legal
 
-  user.get_stat_by_column("gender", 0)
+  user.set_stat_by_column("gender", 0)
   # sets the column "gender" of the 'characters' table (in the DB) to a value of 0
   # Use the Account::set_stat_by_column(column_name, value) method to modify particular columns in the 'characters' table
   ```
