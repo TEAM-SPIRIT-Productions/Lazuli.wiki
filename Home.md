@@ -4,13 +4,15 @@ Lazuli is a pip-compatible Python package designed for use in development of Azu
 Lazuli's API allows access to character and inventory attributes in the form of objects, for easy manipulation.  
 
 ### Milestones:
-- [x] Create Database Model Prototype
+- [x] Create Database Model Prototype - *Milestone for PREVIEW phase*
 - [x] Create Account Model Prototype
 - [x] Create Character Model Prototype
 - [x] Create Equipment Model Prototype
-- [ ] Complete unit testing (*per [ShieldieDB](https://github.com/KOOKIIEStudios/ProjectShieldieDB) standards, to be on par with [SwordieDB](https://github.com/Bratah123/SwordieDB)*)  
+- [x] Complete API Documentation & Usage Examples - *Milestone for RC1 phase*
+- [ ] Create SQL scripts with dummy tester data for unit tests
+- [ ] Complete unit testing (*per [ShieldieDB](https://github.com/KOOKIIEStudios/ProjectShieldieDB) standards, to be on par with [SwordieDB](https://github.com/Bratah123/SwordieDB)*)   - *Milestone for RELEASE phase*
 
-#### Overall Developmental Progress: ![](https://progress-bar.dev/70)  
+#### Overall Developmental Progress: RELEASE CANDIDATE 1 ![](https://progress-bar.dev/70)  
   
 
 ***
