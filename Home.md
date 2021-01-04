@@ -1,5 +1,6 @@
-![Lazuli](https://i.imgur.com/YqApyLs.png)
-## Project Lazuli
+<img src="https://i.imgur.com/YqApyLs.png" width="640" height="320">  
+
+## Welcome to Project Lazuli!
 
 Lazuli is a pip-compatible Python package designed for use in development of AzureMS-based MapleStory private server tools.  
 Lazuli's API allows access to character and inventory attributes in the form of objects, for easy manipulation.  
