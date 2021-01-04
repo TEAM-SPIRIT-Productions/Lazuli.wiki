@@ -1,3 +1,4 @@
+![Lazuli](https://i.imgur.com/YqApyLs.png)
 ## Project Lazuli
 
 Lazuli is a pip-compatible Python package designed for use in development of AzureMS-based MapleStory private server tools.  
