@@ -11,10 +11,10 @@ Lazuli's API allows access to character and inventory attributes in the form of 
 - [x] Create Character Model Prototype
 - [x] Create Equipment Model Prototype
 - [x] Complete API Documentation & Usage Examples - *Milestone for RC1 phase*
-- [ ] Create SQL scripts with dummy tester data for unit tests
-- [ ] Complete unit testing (*per [ShieldieDB](https://github.com/KOOKIIEStudios/ProjectShieldieDB) standards, to be on par with [SwordieDB](https://github.com/Bratah123/SwordieDB)*)   - *Milestone for RELEASE phase*
+- [x] Create SQL scripts with dummy tester data for unit tests
+- [x] Complete unit testing (*per [ShieldieDB](https://github.com/KOOKIIEStudios/ProjectShieldieDB) standards, to be on par with [SwordieDB](https://github.com/Bratah123/SwordieDB)*)   - *Milestone for RELEASE phase*
 
-#### Overall Developmental Progress: RELEASE CANDIDATE 1 ![](https://progress-bar.dev/70)  
+#### Overall Developmental Progress: FULLY RELEASED ![](https://progress-bar.dev/70)  
   
 
 ***
