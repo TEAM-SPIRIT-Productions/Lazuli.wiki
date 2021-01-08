@@ -14,7 +14,7 @@ Lazuli's API allows access to character and inventory attributes in the form of 
 - [x] Create SQL scripts with dummy tester data for unit tests
 - [x] Complete unit testing (*per [ShieldieDB](https://github.com/KOOKIIEStudios/ProjectShieldieDB) standards, to be on par with [SwordieDB](https://github.com/Bratah123/SwordieDB)*)   - *Milestone for RELEASE phase*
 
-#### Overall Developmental Progress: FULLY RELEASED ![](https://progress-bar.dev/70)  
+#### Overall Developmental Progress: FULLY RELEASED  
   
 
 ***
