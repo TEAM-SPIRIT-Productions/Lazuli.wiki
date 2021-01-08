@@ -95,10 +95,22 @@ Acknowledgements:
   
   char.meso = 999999 # Sets meso count to 999,999 in the database
   # The character with IGN "KOOKIIE" now has 999,999 mesos in inventory
+  # Lazuli setters have checks that raise errors with bad inputs (e.g. setting Meso past Meso cap)
+  # You may use a try-catch if you'd like to feed this to another API.
+  # Take for instance, an example with discord.py:
+  try:
+      char.meso = 9999999999999999  # 9 Quadrillion > 10 Billion
+  except Exception as e:
+      print("Error encountered")
+      if type(e) is ValueError:
+          channel = bot.get_channel(config['CHANNEL_ID'])  # just an example of discord.py
+          await channel.send({e.args[0]})
+          # This will send the following message via Discord: "You should not try to set meso to more than 10b!"
   
   char.add_mesos(1) 
   # Adds to the current meso count (i.e. 999999 + 1), and saves the result in the database
   # The character with IGN "KOOKIIE" now has 1,000,000 mesos in inventory
+  # Adders in Lazuli make use of setters, so the same value-checking occurs for bad inputs
   
   char.fame = 2000 # Sets fame to 2000 and saves to database
   char.add_fame(1) # Adds 1 fame to the existing count, and saves the result in the database
