@@ -223,10 +223,9 @@ Acknowledgements:
 
   # Boilerplate code (see above)
   azure = Lazuli()
-  char = azure.get_char_by_name("KOOKIIE")
 
-  # Getting an Inventory object from a Character object
-  inventory = char.inventory
+  # Getting an Inventory object by IGN
+  inventory = azure.get_inv_by_name("KOOKIIE")
 
   # Getting specific inventory tab contents
   equip_inventory = inventory.equip_inv
@@ -244,10 +243,9 @@ Acknowledgements:
 
   # Boilerplate code (see above)
   azure = Lazuli()
-  char = azure.get_char_by_name("KOOKIIE")
 
-  # Getting an Inventory object from a Character object
-  inventory = char.inventory
+  # Getting an Inventory object by IGN
+  inventory = azure.get_inv_by_name("KOOKIIE")
 
   # Getting USE inventory tab contents
   use_inventory = inventory.consume_inv
