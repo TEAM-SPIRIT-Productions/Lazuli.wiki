@@ -7,8 +7,12 @@ NOTE: Please do **not** use Python versions older than 3.6 because:
 1. f-strings are used
 2. dictionaries are assumed to be ordered
 ---
-### How to test:
-#### Step 1: Generate the virtual environment
+## How to test:
+*Make sure Python is already installed first!*
+### Step 1: Generate the virtual environment
+#### Automated Route:
+  - In the root of the repository, find `setup.bat` and run it.
+#### Manual Route:
   - In the root of the repository, create a virtual environment using `Python -m venv venv`
     - Substitute "Python" with whichever command you have assigned to Python 3.6 - 3.9
   - Activate the virtual environment using `call venv\scripts\activate.bat` in Command Prompt 
@@ -17,7 +21,7 @@ NOTE: Please do **not** use Python versions older than 3.6 because:
     - Note: You can deactivate the venv by using the command deactivate
   - Use the command `pip install -r requirements.txt` to install the required modules
     - Use `pip install wheel`, if the above commands throw errors
-#### Step 2: Import the module
+### Step 2: Import the module
   - In the root of the repository,activate the virtual environment (see above)
   - Start the Python REPL: `venv/scripts/python`
     - Substitute "python" with whichever command you used in Step 1
