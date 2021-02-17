@@ -29,7 +29,10 @@ NOTE: Please do **not** use Python versions older than 3.6 because:
   - Proceed with testing. (Examples pending)
 ---
 ### Automated Unit Testing
-  - Unit tests pending
+  - Run the SQL script `Lazuli/unit_test/SQLScripts/create_tester_accounts.sql` to add tester accounts
+  - Move the contents of `Lazuli/unit_test/tests/` to the root of the repository
+    - *Note: Copying won't work - there should only be 1 copy of these files in the repository!*
+  - Run `start_test.bat`
 ---
 ### API Docs
   - API Docs are hosted [here](https://team-spirit-productions.github.io/Lazuli/reference/lazuli/)
