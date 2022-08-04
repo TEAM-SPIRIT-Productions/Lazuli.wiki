@@ -17,7 +17,7 @@ Here are the tasks to be completed in the migration process:
 
 - [x] Remove distribution- and documentation-related dependencies from end-user's requirements file
 - [x] Run unit tests for BOTH virtual environments (to check for dependency-related issues)
-- [ ] Create separate requirements file for contributors
+- [x] Create separate requirements file for contributors
 - [x] Change documentation library from `Portray` to `pdoc`
 - [x] Reformat docstrings in `__init__` to follow Google style
 - [x] Reformat docstrings in `account` to follow Google style
