@@ -10,6 +10,7 @@
 ### Miscellaneous
   - [Technical Details][tech]
   - [API Docs](https://team-spirit-productions.github.io/Lazuli/reference/lazuli/)
+  - [Migration to v3][migration]
 
 [home]: https://github.com/TEAM-SPIRIT-Productions/Lazuli/wiki
 [tech]: https://github.com/TEAM-SPIRIT-Productions/Lazuli/wiki/Technical-Details
@@ -19,3 +20,4 @@
 [char_info]: https://github.com/TEAM-SPIRIT-Productions/Lazuli/wiki/Sample-Code-Fragments#manipulating-character-information
 [account_info]: https://github.com/TEAM-SPIRIT-Productions/Lazuli/wiki/Sample-Code-Fragments#manipulating-user-information
 [inv_info]: https://github.com/TEAM-SPIRIT-Productions/Lazuli/wiki/Sample-Code-Fragments#manipulating-inventory-information
+[migration]: https://github.com/TEAM-SPIRIT-Productions/Lazuli/wiki/Migration-from-v2-to-v3
