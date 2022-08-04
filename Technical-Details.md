@@ -1,9 +1,9 @@
 ## Technical Details
 |  | Target Minimum | Target Maximum |
 |---|---|---|
-| Python | 3.6.12 | 3.9.0 |
+| Python | 3.10 | 3.10 |
 
-NOTE: Please do **not** use Python versions older than 3.6 because:
+NOTE: Please do **not** use Python versions older than 3.8 because:
 1. f-strings are used
 2. dictionaries are assumed to be ordered
 ---
@@ -14,7 +14,7 @@ NOTE: Please do **not** use Python versions older than 3.6 because:
   - In the root of the repository, find `setup.bat` and run it.
 #### Manual Route:
   - In the root of the repository, create a virtual environment using `Python -m venv venv`
-    - Substitute "Python" with whichever command you have assigned to Python 3.6 - 3.9
+    - Substitute "Python" with whichever command you have assigned to Python 3.8 - 3.11
   - Activate the virtual environment using `call venv\scripts\activate.bat` in Command Prompt 
     - The command is `venv/scripts/activate` in PowerShell
     - Note: PowerShell can take both backslash and forward slashes, but CMD only accepts backslashes
