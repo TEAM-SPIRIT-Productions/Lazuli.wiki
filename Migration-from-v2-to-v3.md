@@ -32,6 +32,7 @@ Here are the tasks to be completed in the migration process:
 - [ ] Add type hints for `database`
 - [ ] Add type hints for `inventory`
 - [ ] Add type hints for `utility`
+- [ ] Rewrite build script
 - [ ] Merge `pdoc` branch with `main`
 - [ ] Test CI workflow on GitHub
 - [ ] Publish to PyPi
