@@ -22,7 +22,7 @@ Here are the tasks to be completed in the migration process:
 - [x] Reformat docstrings in `__init__` to follow Google style
 - [x] Reformat docstrings in `account` to follow Google style
 - [x] Reformat docstrings in `character` to follow Google style
-- [ ] Reformat docstrings in `database` to follow Google style
+- [x] Reformat docstrings in `database` to follow Google style
 - [ ] Reformat docstrings in `inventory` to follow Google style
 - [ ] Reformat docstrings in `utility` to follow Google style
 - [ ] Replace the `JOBS` dictionary in `__init__` module with the SpiritSuite YAML document
