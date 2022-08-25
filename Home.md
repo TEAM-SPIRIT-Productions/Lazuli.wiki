@@ -20,11 +20,5 @@ Lazuli's API allows access to character and inventory attributes in the form of 
 ***
 
 ### This project is proudly brought to you by the team from **SpiritMS**.  
-![Team Spirit](https://media.discordapp.net/attachments/731528944402300977/774808132169760828/spirit_banner.png?width=1220&height=610)
 
-#### Banner Creator:  
-Artist: Mille  
-Character: Millefleuris of Yellonde  
-Website: http://magnoliophytas.tumblr.com/  
-Twitter: [@lachelein](https://twitter.com/lachelein?lang=en)  
-*"A normal day for the spirits in the mysterious forest of Arcana, where a darkness looms."*
+![SpiritBanner_High](https://user-images.githubusercontent.com/25145447/186726513-f0994a4c-dece-4649-a04c-32416be85141.gif)
