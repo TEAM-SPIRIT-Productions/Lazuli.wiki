@@ -21,6 +21,7 @@ Here are the tasks to be completed in the migration process:
 - [x] Remove distribution- and documentation-related dependencies from end-user's requirements file
 - [x] Run unit tests for BOTH virtual environments (to check for dependency-related issues)
 - [x] Create separate requirements file for contributors
+- [ ] Remove unit test-related dependencies from end-user's requirements file
 
 ### Clean up docs
 - [x] Change documentation library from `Portray` to `pdoc`
