@@ -30,6 +30,7 @@ NOTE: Please do **not** use Python versions older than 3.8 because:
 ---
 ### Automated Unit Testing
   - Run the SQL script `Lazuli/unit_test/SQLScripts/create_tester_accounts.sql` to add tester accounts
+    - If you used AzureMS's initialisation script, make sure to set the admin account to `0` for the `loggedin` column in `accounts`
   - Move the contents of `Lazuli/unit_test/tests/` to the root of the repository
     - *Note: Copying won't work - there should only be 1 copy of these files in the repository!*
   - Run `start_test.bat`
