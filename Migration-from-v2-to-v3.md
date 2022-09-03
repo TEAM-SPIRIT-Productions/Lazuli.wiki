@@ -21,11 +21,11 @@ Here are the tasks to be completed in the migration process:
 - [x] Remove distribution- and documentation-related dependencies from end-user's requirements file
 - [x] Run unit tests for BOTH virtual environments (to check for dependency-related issues)
 - [x] Create separate requirements file for contributors
-- [ ] Remove unit test-related dependencies from end-user's requirements file
+- [x] Remove unit test-related dependencies from end-user's requirements file
 
 ### PEP 621 Compliance
-- [ ] Require version `>=61.0` for `setuptools`
-- [ ] Migrate metadata to `pyproject.toml`
+- [x] Require version `>=61.0` for `setuptools`
+- [x] Migrate metadata to `pyproject.toml`
 
 ### Clean up docs
 - [x] Change documentation library from `Portray` to `pdoc`
@@ -52,5 +52,13 @@ Here are the tasks to be completed in the migration process:
 - [ ] Merge `pdoc` branch with `main`
 - [ ] Test CI workflow on GitHub
 
+
+### Modify setup script for contributors
+- [ ] Re-export `requirements.txt` and `contributor_requirements.txt`
+- [ ] Add switch to choose between `use` and `test and distribute`
+
 ### Distribute
+- [ ] Test publish to `testpypi`
+    - This is to make sure the change in metadata handling (see: `PEP 621 Compliance` above) does not break the package
+- [ ] Test install `testpypi` package
 - [ ] Publish to PyPi
