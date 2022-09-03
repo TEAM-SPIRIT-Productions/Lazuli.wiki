@@ -7,19 +7,22 @@ The other issue is with Python (and dependency) version changes. While Lazuli v2
 
 Alongside these technical changes, we will also add type hints as well as improve on API documentation, to enhance the usability of Lazuli downstream. As part of the improvements to API documentation, we will not only ensure that docstrings comply with Google style, but also be automatically generated into a set of API docs on GitHub Pages as part of a new CI process. We will also refactor the Job-ID-to-common-name mapping system to be compliant and/or compatible with SpiritSuite's existing YAML-based solution(s).
 
-## Users
+## Information for Users
 No action is needed other than re-creation of the virtual environment. We highly recommend starting from a new virtual environment, due to the numerous changes in dependencies.
 
 Simply delete your current `venv` folder, and re-create the virtual environment (see [wiki](https://github.com/TEAM-SPIRIT-Productions/Lazuli/wiki/Technical-Details) for how to generate `venv`).
 
 *Note: Existing documentation for Lazuli v2 will remain on the `gh-pages` branch, for posterity.*
 
-## Contributors
+## Information for Contributors
 Here are the tasks to be completed in the migration process:
 
+### Clean up virtual environment
 - [x] Remove distribution- and documentation-related dependencies from end-user's requirements file
 - [x] Run unit tests for BOTH virtual environments (to check for dependency-related issues)
 - [x] Create separate requirements file for contributors
+
+### Clean up docs
 - [x] Change documentation library from `Portray` to `pdoc`
 - [x] Reformat docstrings in `__init__` to follow Google style
 - [x] Reformat docstrings in `account` to follow Google style
@@ -27,14 +30,22 @@ Here are the tasks to be completed in the migration process:
 - [x] Reformat docstrings in `database` to follow Google style
 - [x] Reformat docstrings in `inventory` to follow Google style
 - [x] Reformat docstrings in `utility` to follow Google style
+
+### Compliance with `SpiritSuite`
 - [ ] Replace the `JOBS` dictionary in `__init__` module with the SpiritSuite YAML document
 - [ ] Run unit tests for BOTH virtual environments (to check for YAML-related issues)
+
+### Improve IDE hints downstream
 - [ ] Add type hints for `account`
 - [ ] Add type hints for `character`
 - [ ] Add type hints for `database`
 - [ ] Add type hints for `inventory`
 - [ ] Add type hints for `utility`
+
+### Migrate API docs auto-generation from `portray` to `pdocs`
 - [ ] Rewrite build script
 - [ ] Merge `pdoc` branch with `main`
 - [ ] Test CI workflow on GitHub
+
+### Distribute
 - [ ] Publish to PyPi
