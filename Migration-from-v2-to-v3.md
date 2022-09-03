@@ -23,6 +23,10 @@ Here are the tasks to be completed in the migration process:
 - [x] Create separate requirements file for contributors
 - [ ] Remove unit test-related dependencies from end-user's requirements file
 
+### PEP 621 Compliance
+- [ ] Require version `>=61.0` for `setuptools`
+- [ ] Migrate metadata to `pyproject.toml`
+
 ### Clean up docs
 - [x] Change documentation library from `Portray` to `pdoc`
 - [x] Reformat docstrings in `__init__` to follow Google style
