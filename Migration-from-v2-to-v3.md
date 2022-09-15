@@ -37,8 +37,8 @@ Here are the tasks to be completed in the migration process:
 - [x] Reformat docstrings in `utility` to follow Google style
 
 ### Compliance with `SpiritSuite`
-- [ ] Replace the `JOBS` dictionary in `__init__` module with the SpiritSuite YAML document
-- [ ] Run unit tests for BOTH virtual environments (to check for YAML-related issues)
+- [x] Replace the `JOBS` dictionary in `__init__` module with the SpiritSuite YAML document
+- [x] Run unit tests for BOTH virtual environments (to check for YAML-related issues)
 
 ### Improve IDE hints downstream
 - [ ] Add type hints for `account`
