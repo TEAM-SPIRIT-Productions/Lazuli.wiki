@@ -45,7 +45,7 @@ Here are the tasks to be completed in the migration process:
 - [ ] Add type hints for `character`
 - [x] Add type hints for `database`
 - [ ] Add type hints for `inventory`
-- [ ] Add type hints for `utility`
+- [x] Add type hints for `utility`
 
 ### Migrate API docs auto-generation from `portray` to `pdocs`
 - [ ] Rewrite build script
