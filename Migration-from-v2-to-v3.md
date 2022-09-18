@@ -40,7 +40,7 @@ Here are the tasks to be completed in the migration process:
 - [x] Replace the `JOBS` dictionary in `__init__` module with the SpiritSuite YAML document
 - [x] Run unit tests for BOTH virtual environments (to check for YAML-related issues)
 
-### Improve IDE hints downstream
+### Improve IDE hints downstream/PEP 484 Compliance
 - [ ] Add type hints for `account`
 - [ ] Add type hints for `character`
 - [x] Add type hints for `database`
