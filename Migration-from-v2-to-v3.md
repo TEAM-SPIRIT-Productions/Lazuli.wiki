@@ -42,7 +42,7 @@ Here are the tasks to be completed in the migration process:
 
 ### Improve IDE hints downstream/PEP 484 Compliance
 - [x] Add type hints for `account`
-- [ ] Add type hints for `character`
+- [x] Add type hints for `character`
 - [x] Add type hints for `database`
 - [x] Add type hints for `inventory`
 - [x] Add type hints for `utility`
