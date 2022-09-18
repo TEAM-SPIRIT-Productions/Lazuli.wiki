@@ -43,7 +43,7 @@ Here are the tasks to be completed in the migration process:
 ### Improve IDE hints downstream
 - [ ] Add type hints for `account`
 - [ ] Add type hints for `character`
-- [ ] Add type hints for `database`
+- [x] Add type hints for `database`
 - [ ] Add type hints for `inventory`
 - [ ] Add type hints for `utility`
 
