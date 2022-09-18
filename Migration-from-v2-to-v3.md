@@ -44,21 +44,20 @@ Here are the tasks to be completed in the migration process:
 - [ ] Add type hints for `account`
 - [ ] Add type hints for `character`
 - [x] Add type hints for `database`
-- [ ] Add type hints for `inventory`
+- [x] Add type hints for `inventory`
 - [x] Add type hints for `utility`
-
-### Migrate API docs auto-generation from `portray` to `pdocs`
-- [ ] Rewrite build script
-- [ ] Merge `pdoc` branch with `main`
-- [ ] Test CI workflow on GitHub
-
 
 ### Modify setup script for contributors
 - [ ] Re-export `requirements.txt` and `contributor_requirements.txt`
 - [ ] Add switch to choose between `use` and `test and distribute`
 
-### Distribute
+### Migrate API docs auto-generation from `portray` to `pdocs`
+- [ ] Rewrite build script
 - [ ] Test publish to `testpypi`
     - This is to make sure the change in metadata handling (see: `PEP 621 Compliance` above) does not break the package
 - [ ] Test install `testpypi` package
+- [ ] Merge `pdoc` branch with `main`
+- [ ] Test CI workflow on GitHub
+
+### Distribute
 - [ ] Publish to PyPi
