@@ -48,8 +48,8 @@ Here are the tasks to be completed in the migration process:
 - [x] Add type hints for `utility`
 
 ### Modify setup script for contributors
-- [ ] Re-export `requirements.txt` and `contributor_requirements.txt`
-- [ ] Add switch to choose between `use` and `test and distribute`
+- [x] Re-export `requirements.txt` and `contributor_requirements.txt`
+- [x] Add switch to choose between `use` and `test and distribute`
 
 ### Migrate API docs auto-generation from `portray` to `pdocs`
 - [ ] Rewrite build script
