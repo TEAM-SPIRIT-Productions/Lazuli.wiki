@@ -41,7 +41,7 @@ Here are the tasks to be completed in the migration process:
 - [x] Run unit tests for BOTH virtual environments (to check for YAML-related issues)
 
 ### Improve IDE hints downstream/PEP 484 Compliance
-- [ ] Add type hints for `account`
+- [x] Add type hints for `account`
 - [ ] Add type hints for `character`
 - [x] Add type hints for `database`
 - [x] Add type hints for `inventory`
