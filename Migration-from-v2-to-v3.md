@@ -57,7 +57,7 @@ Here are the tasks to be completed in the migration process:
     - This is to make sure the change in metadata handling (see: `PEP 621 Compliance` above) does not break the package
 - [x] Test install `testpypi` package
 - [x] Merge `pdoc` branch with `main`
-- [ ] Test CI workflow on GitHub
+- [x] Test CI workflow on GitHub
 
 ### Distribute
-- [ ] Publish to PyPi
+- [x] Publish to PyPi
