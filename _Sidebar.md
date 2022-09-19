@@ -9,7 +9,7 @@
   - [Manipulate Inventory Info][inv_info]
 ### Miscellaneous
   - [Technical Details][tech]
-  - [API Docs](https://team-spirit-productions.github.io/Lazuli/reference/lazuli/)
+  - [API Docs](https://team-spirit-productions.github.io/Lazuli/)
   - [Migration to v3][migration]
 
 [home]: https://github.com/TEAM-SPIRIT-Productions/Lazuli/wiki
